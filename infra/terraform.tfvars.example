@@ -1,0 +1,28 @@
+# AWS Region
+aws_region = "eu-central-1"
+
+# Project Configuration
+project_name = "asterra"
+environment  = "dev"
+
+# VPC Configuration
+vpc_cidr           = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+private_subnet1_cidr = "10.0.2.0/24"
+private_subnet2_cidr = "10.0.3.0/24"
+
+# Instance Configuration
+instance_type = "t2.micro"
+
+# Database Configuration
+db_username = "dbmaster"
+db_password = "YourSecurePassword123!"
+
+# Network Security
+allowed_ip_ranges = [
+  "YOUR_IP_ADDRESS/32",  # Replace with your IP address
+  "10.0.0.0/8"           # VPC CIDR
+]
+
+# Domain Configuration
+domain_name = "asterra-dev.com"

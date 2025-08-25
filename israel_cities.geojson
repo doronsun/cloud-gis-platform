@@ -1,0 +1,215 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.7818, 32.0853]
+      },
+      "properties": {
+        "name": "תל אביב",
+        "type": "עיר",
+        "population": "460613",
+        "area": "52",
+        "description": "העיר הגדולה בישראל, מרכז כלכלי ותרבותי"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.2137, 31.7683]
+      },
+      "properties": {
+        "name": "ירושלים",
+        "type": "עיר",
+        "population": "936047",
+        "area": "125",
+        "description": "בירת ישראל, עיר הקודש"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.8667, 32.0667]
+      },
+      "properties": {
+        "name": "חיפה",
+        "type": "עיר",
+        "population": "285316",
+        "area": "64",
+        "description": "עיר הנמל הצפונית, עיר מעורבת"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.7833, 31.7833]
+      },
+      "properties": {
+        "name": "באר שבע",
+        "type": "עיר",
+        "population": "209687",
+        "area": "117",
+        "description": "בירת הנגב, עיר הדרום"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.8000, 32.1000]
+      },
+      "properties": {
+        "name": "פתח תקווה",
+        "type": "עיר",
+        "population": "244275",
+        "area": "39",
+        "description": "אם המושבות"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.8500, 32.0333]
+      },
+      "properties": {
+        "name": "ראשון לציון",
+        "type": "עיר",
+        "population": "254384",
+        "area": "59",
+        "description": "עיר גדולה במרכז הארץ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.8167, 32.1667]
+      },
+      "properties": {
+        "name": "נתניה",
+        "type": "עיר",
+        "population": "220000",
+        "area": "29",
+        "description": "עיר חוף במרכז הארץ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.7500, 31.9500]
+      },
+      "properties": {
+        "name": "אשדוד",
+        "type": "עיר",
+        "population": "225939",
+        "area": "47",
+        "description": "עיר נמל בדרום הארץ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.9000, 32.1833]
+      },
+      "properties": {
+        "name": "הרצליה",
+        "type": "עיר",
+        "population": "95000",
+        "area": "22",
+        "description": "עיר חוף צפונית לתל אביב"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.7667, 32.0333]
+      },
+      "properties": {
+        "name": "רחובות",
+        "type": "עיר",
+        "population": "147878",
+        "area": "23",
+        "description": "עיר מדע ומחקר"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.4961, 32.9647]
+      },
+      "properties": {
+        "name": "צפת",
+        "type": "עיר",
+        "population": "36000",
+        "area": "29",
+        "description": "עיר הקבלה והמיסטיקה"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.5333, 32.7947]
+      },
+      "properties": {
+        "name": "טבריה",
+        "type": "עיר",
+        "population": "44000",
+        "area": "10",
+        "description": "עיר על שפת הכנרת"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.6500, 31.8000]
+      },
+      "properties": {
+        "name": "קריית גת",
+        "type": "עיר",
+        "population": "54000",
+        "area": "16",
+        "description": "עיר בנגב הצפוני"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.3000, 32.9667]
+      },
+      "properties": {
+        "name": "ראש פינה",
+        "type": "מושבה",
+        "population": "3000",
+        "area": "17",
+        "description": "מושבה היסטורית בגליל"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.8500, 31.2500]
+      },
+      "properties": {
+        "name": "אילת",
+        "type": "עיר",
+        "population": "52000",
+        "area": "84",
+        "description": "עיר הדרום, על שפת ים סוף"
+      }
+    }
+  ]
+}

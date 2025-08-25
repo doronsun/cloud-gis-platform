@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.78540704510234, 31.234230049338645]
+      },
+      "properties": {
+        "name": "הבית של ההורים",
+        "type": "בית",
+        "description": "הבית של ההורים שלי! 🏠❤️",
+        "owner": "ההורים",
+        "address": "ישראל",
+        "favorite_place": true,
+        "color": "#4ECDC4",
+        "icon": "home"
+      }
+    }
+  ]
+}

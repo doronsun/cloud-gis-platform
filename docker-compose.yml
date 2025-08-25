@@ -1,0 +1,41 @@
+services:
+  db:
+    image: postgis/postgis:15-3.4
+    platform: linux/amd64
+    container_name: cloud-gis-postgis
+    environment:
+      POSTGRES_USER: dbmaster
+      POSTGRES_PASSWORD: Admin123!
+      POSTGRES_DB: cloud-gis
+    ports:
+      - "5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+      # סקריפט אתחול שיבנה טבלאות ויכניס דוגמאות בריצה הראשונה של ה-DB:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/20_init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dbmaster -d cloud-gis -h localhost"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    platform: linux/amd64
+    container_name: cloud-gis-api
+    environment:
+      DB_HOST: db
+      DB_NAME: cloud-gis
+      DB_USER: dbmaster
+      DB_PASS: Admin123!
+    ports:
+      - "8000:5000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db-data:
+

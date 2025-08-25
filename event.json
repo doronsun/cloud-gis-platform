@@ -1,0 +1,15 @@
+{
+  "Records": [
+    {
+      "s3": {
+        "bucket": {
+          "name": "asterra-geojson-trigger"
+        },
+        "object": {
+          "key": "data.geojson"
+        }
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.0253557316167, 31.06476339736767]
+      },
+      "properties": {
+        "name": "הבית שלי בדימונה",
+        "type": "בית",
+        "description": "זה הבית שלי בדימונה! 🏠",
+        "owner": "דורון",
+        "address": "דימונה, ישראל",
+        "favorite_place": true,
+        "color": "#FF6B6B",
+        "icon": "home"
+      }
+    }
+  ]
+}

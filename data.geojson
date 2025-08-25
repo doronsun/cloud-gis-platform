@@ -1,0 +1,22 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Tel Aviv" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [34.7818, 32.0853]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Jerusalem" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [35.2137, 31.7683]
+      }
+    }
+  ]
+}
+
